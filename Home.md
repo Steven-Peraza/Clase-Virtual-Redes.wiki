@@ -1,1 +1,7 @@
-Welcome to the Clase-Virtual-Redes wiki!
+## Bienvenido(a) al wiki de la Primera Clase Virtual de Redes!
+
+Ésta wiki está dirigida a la definición y caracterización de los protocolos Abrir el Camino más Corto Primero (OSPF por sus siglas en inglés) y Protocolo de Enrutamiento de Gateway Interior (IGRP por sus siglas en inglés), sus fortalezas y debilidades como algoritmos de enrutamiento, así como también ejemplos de implementación y otros posibles usos de los mismos.
+
+### Grupo de Trabajo
+
+(Aquí van las fotos y datos de nosotros...)
