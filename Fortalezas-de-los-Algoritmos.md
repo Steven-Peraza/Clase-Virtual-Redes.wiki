@@ -14,3 +14,14 @@ Ante cualquier cambio que ocurra, se comunica a través de Estados de Enlace, y 
 
 
 * ## Algoritmo IGRP
+
+Como se mencionó anteriormente, IGRP es un protocolo que permite a las puertas de enlace construir su tabla de enrutamiento mediante el intercambio de información con otras puertas de enlace, ésto lo consigue mediante el algoritmo Bellman–Ford, el cual es similar al Dijkstra, pero éste funciona también con pesos negativos.
+
+El protocolo Extendido (EIGRP) utiliza otro algoritmo, el de Actualización Difusa o DUAL por sus siglas en inglés, el cual es más eficiente que el Bellman-Ford y evita que las rutas tomen una ruta cíclica.
+
+Este algoritmo funciona de la siguiente manera: una puerta de enlace comienza con entradas para todas las redes que están conectadas directamente a ella. Obtiene información sobre otras redes mediante el intercambio de actualizaciones de enrutamiento con puertas de enlace adyacentes. 
+
+En el caso más simple, la puerta de enlace encontrará una ruta que representa la mejor manera de llegar a cada red. Una ruta se caracteriza por la próxima puerta de enlace a la que se deben enviar los paquetes, la interfaz de red que se debe utilizar y la información métrica. La información métrica es un conjunto de números que caracterizan qué tan buena es la ruta. Esto le permite a la puerta de enlace comparar rutas que ha escuchado de varias puertas de enlace y decidir cuál usar.
+
+Para finalizar, la métrica con la que se elige la mejor ruta a utilizar es la siguiente:
+(Imagen)
