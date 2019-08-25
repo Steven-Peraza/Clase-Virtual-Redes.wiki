@@ -15,6 +15,8 @@ Según CITAR CISCO, el protocolo posee las siguientes ventajas con respecto a ot
 * Permite una definición lógica de redes en la que los routers se pueden dividir en áreas.
 * Permite la autenticación de ruteo a través de distintos métodos de autenticación de contraseñas.
 
+
+
 * ## **Interior Gateway Routing Protocol (IGRP)**
 
 El IGRP es un protocolo del tipo de Vector de Distancias, es decir, para realizar el enrutamiento se basa en las distancias, las cuales se calculan según el número de routers, de ahí utilizando su algoritmo, elige la mejor ruta según el menor número de saltos.
