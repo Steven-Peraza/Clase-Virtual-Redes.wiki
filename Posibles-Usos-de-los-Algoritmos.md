@@ -1,1 +1,6 @@
-Para irnos a la concha de la lora? XD
+Dentro de los posibles usos de éste par de algoritmos están los siguientes:
+
+* ## OSPF
+
+
+* ## IGRP
