@@ -10,7 +10,9 @@ Una vez que todos los routers/nodos enviaron su Estado y cada router/nodo tiene 
 
 Ante cualquier cambio que ocurra, se comunica a través de Estados de Enlace, y el algoritmo Dijkstra se recalcula nuevamente. (Cisco, sf.)
 
-# PONER IMAGEN!!!
+### Representación del Algoritmo
+
+<img src="https://github.com/Steven-Peraza/Clase-Virtual-Redes/blob/master/Dijkstra_Animation.gif">
 
 
 * ## Algoritmo IGRP
