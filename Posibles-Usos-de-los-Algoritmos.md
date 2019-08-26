@@ -12,4 +12,4 @@ Otro posible uso es en Redes multi-proveedor, es decir, redes no solamente exclu
 
 Este protocolo, al ser exclusivo de Cisco, sus usos se limitan solamente a redes Cisco.
 
-Al igual que el OSFP, sus usos principales son para redes medianas a grandes, pero como se dijo anteriormente, sólo en Redes Cisco.
+Al igual que el OSFP, sus usos principales son para redes medianas a grandes, pero como se dijo anteriormente, sólo en Redes Cisco. (Cisco, 2018). 
