@@ -4,9 +4,9 @@ Dentro de los posibles usos de éste par de algoritmos están los siguientes:
 
 Como éste es un protocolo estándar que lleva bastante tiempo en el mundo de las Redes, es soportado por casi todos los fabricantes, OSPF es uno de los pocos protocolos que pueden ser utilizados casi en cualquier situación donde se requiera.
 
-Uno de los grandes usos de éste protocolo es en redes empresariales, las cuales interconectan sus dispositivos mediante WANs. Para redes pequeñas no es buena idea utilizar éste protocolo, para eso se pueden usar rutas estáticas u otro protocolo como RIP.
+Uno de los grandes usos de éste protocolo es en redes empresariales, las cuales interconectan sus dispositivos mediante WANs. Para redes pequeñas no es buena idea utilizar éste protocolo, para eso se pueden usar rutas estáticas u otro protocolo como RIP. (Banks, 2014)
 
-Otro posible uso es en Redes multi-proveedor, es decir, redes no solamente exclusivas de Cisco, en éstos casos es necesario utilizar OSFP.
+Otro posible uso es en Redes multi-proveedor, es decir, redes no solamente exclusivas de Cisco, en éstos casos es necesario utilizar OSFP. (StackExchange, 2016)
 
 * ## IGRP/EIGRP
 
