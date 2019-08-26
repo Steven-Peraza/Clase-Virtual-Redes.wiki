@@ -5,4 +5,4 @@
 ### Grupo de Trabajo
 
 <img src="https://github.com/Steven-Peraza/Clase-Virtual-Redes/blob/master/Quehagoaqui.jpg" width="150">
-
+<img src="https://github.com/Steven-Peraza/Clase-Virtual-Redes/blob/master/56106080_635558240237384_3238424767321079808_n.jpg" width="150">
