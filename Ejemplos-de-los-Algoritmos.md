@@ -10,4 +10,4 @@ En este ejemplo se quiere llegar del enrutador E al enrutatador A, y para eso se
 
 El enrutador E elige la ruta ECA con una métrica de 20 porque 20 es mejor que 30 y 45. 
 
-Esto seria un ejemplo de carga con el protocolo IGRP.
+Esto seria un ejemplo básico de carga con el protocolo IGRP.
