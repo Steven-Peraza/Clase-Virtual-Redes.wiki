@@ -14,3 +14,4 @@ Este protocolo, al ser exclusivo de Cisco, sus usos se limitan solamente a redes
 
 Al igual que el OSFP, sus usos principales son para redes medianas a grandes, pero como se dijo anteriormente, sólo en Redes Cisco. (Cisco, 2018). 
 
+https://github.com/Steven-Peraza/Clase-Virtual-Redes/blob/master/red-cisco-routers-switchs-cisco.png
