@@ -8,10 +8,16 @@ Uno de los grandes usos de éste protocolo es en redes empresariales, las cuales
 
 Otro posible uso es en Redes multi-sitio, es decir, redes no solamente exclusivas de Cisco, en éstos casos es necesario utilizar OSFP. (StackExchange, 2016)
 
+### Representación Redes Wan
+<img src="https://github.com/Steven-Peraza/Clase-Virtual-Redes/blob/master/redes_emp1-300x225.jpg" width = 350>
+
+
 * ## IGRP/EIGRP
 
 Este protocolo, al ser exclusivo de Cisco, sus usos se limitan solamente a redes Cisco.
 
 Al igual que el OSFP, sus usos principales son para redes medianas a grandes, pero como se dijo anteriormente, sólo en Redes Cisco. (Cisco, 2018). 
 
-https://github.com/Steven-Peraza/Clase-Virtual-Redes/blob/master/red-cisco-routers-switchs-cisco.png
+### Representación Redes Cisco
+<img src="https://github.com/Steven-Peraza/Clase-Virtual-Redes/blob/master/red-cisco-routers-switchs-cisco.png" width = 350>
+
