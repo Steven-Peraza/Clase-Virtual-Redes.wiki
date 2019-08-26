@@ -4,4 +4,5 @@
 
 ### Grupo de Trabajo
 
-(Aquí van las fotos y datos de nosotros...)
+<img src="https://github.com/Steven-Peraza/Clase-Virtual-Redes/blob/master/Quehagoaqui.jpg" width="150">
+
