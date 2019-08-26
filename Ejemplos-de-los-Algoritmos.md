@@ -1,4 +1,4 @@
-#IGRP
+# IGRP
 
 * IGRP envía actualizaciones de enrutamiento a intervalos de 90 segundos, publicando las redes en un sistema autónomo en particular.
 * La ruta elegida será la de menor métrica compuesta, en esta intervienen 5 factores que son:
