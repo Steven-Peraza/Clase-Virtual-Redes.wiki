@@ -25,6 +25,8 @@ En el caso más simple, la puerta de enlace encontrará una ruta que representa 
 
 Para finalizar, la métrica con la que se elige la mejor ruta a utilizar es la siguiente:
 
-https://github.com/Steven-Peraza/Clase-Virtual-Redes/blob/master/formula.jpg
+<img src="https://github.com/Steven-Peraza/Clase-Virtual-Redes/blob/master/formula.jpg">
+
+Donde las K son parámetros multiplicados por las métricas mencionadas anteriormente, Ancho de Banda, Carga, Demora y Confiabilidad.
 
 
