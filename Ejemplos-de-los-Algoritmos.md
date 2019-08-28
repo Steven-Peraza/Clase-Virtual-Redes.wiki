@@ -14,6 +14,9 @@ Esto seria un ejemplo básico de carga con el protocolo IGRP.
 
 # OSPF - Dijkstra
 
+En el caso del algoritmo OSPF, se aplica el algoritmo Dijkstra para elegir la ruta que vaya generando un menor costo entre los nodos vecinos.
+Para realizar dicho cálculo, se toma el costo que hay entre cada enlace. Dicho costo es calculado mediante la fórmula 100.000.000/Bw, donde esos 100.000.000 representan el ancho de banda de referencia y Bw el ancho de banda.
+
 ![](https://github.com/Steven-Peraza/Clase-Virtual-Redes/blob/master/topolOSPF.png?raw=true)
 
-En el caso del algoritmo empleado en el protocolo OSPF
+En la imagen anterior se puede apreciar como desde el Router
