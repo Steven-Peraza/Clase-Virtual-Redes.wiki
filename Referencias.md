@@ -9,6 +9,8 @@ Cisco. (sf.). Guía de diseño de OSPF. Recuperado desde https://www.cisco.com/c
 
 Cisco. (2018). When and where to use EIGRP? Which kind of company use it? Recuperado desde https://learningnetwork.cisco.com/thread/125614
 
+Colomés, P. (2010). Comprendiendo el concepto de métrica – RedesCisco.NET. Recuperado desde http://www.redescisco.net/sitio/2010/07/09/comprendiendo-el-concepto-de-metrica/
+
 Firewall. (2018). Interior Gateway Protocol - IGRP. Recuperado desde http://www.firewall.cx/networking-topics/routing/routing-protocols/187-routing-protocol-igrp.html
 
 StackExchange. (2016). When/Why to use OSPF? Recuperado desde https://networkengineering.stackexchange.com/questions/30302/when-why-to-use-ospf
