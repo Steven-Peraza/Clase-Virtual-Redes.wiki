@@ -15,3 +15,5 @@ Esto seria un ejemplo básico de carga con el protocolo IGRP.
 # OSPF - Dijkstra
 
 ![](https://github.com/Steven-Peraza/Clase-Virtual-Redes/blob/master/topolOSPF.png?raw=true)
+
+![]En el caso del algoritmo empleado en el protocolo OSPF
