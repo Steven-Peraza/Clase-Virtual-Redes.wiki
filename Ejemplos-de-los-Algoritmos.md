@@ -29,6 +29,6 @@ En la imagen anterior se puede apreciar las siguientes rutas y sus costos:
 * R1->R4 = 781. Esto debido a que 100.000.000/128.000 = 781
 
 Una vez que el Router 1 determina el peso de cada una de las rutas, el mismo se dedica a sumar los costos de las rutas.
-1) En el caso de una ruta directa entre R1->R4, se tendría un peso de 782.(781+1)
-2) Por otro lado, se tiene la ruta R1->R2->R3->R4, la cual tiene un peso de 591. (100 + 100 + 390 + 1)
+1) En el caso de una ruta directa entre R1->R4, se tendría un peso de 782.(781+1).
+2) Por otro lado, se tiene la ruta R1->R2->R3->R4, la cual tiene un peso de 591. (100 + 100 + 390 + 1).
 En este caso elegirá como ruta favorita la 2 y agregará la misma a su tabla de enrutamientos.
