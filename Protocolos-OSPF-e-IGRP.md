@@ -26,7 +26,7 @@ Además posee una serie de contadores de tiempo para mejorar su rendimiento y fu
 
 Como dato importante, se debe aclarar que éste protocolo es obsoleto y que fue reemplazado hace muchos años por el EIGRP, el cual es una versión extendida de éste protocolo, por lo que se explicarán las ventajas de ésta versión extendida. (Wikipedia contributors, 2019). 
 
-### Ventajas del OSPF
+### Ventajas del IGRP
 
 Según Wikipedia contributors (2019), las ventajas del OSPF son:
 
